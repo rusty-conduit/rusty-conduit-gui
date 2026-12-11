@@ -12,7 +12,7 @@
   const LINKS: { label: string; url: string; note: string }[] = [
     {
       label: "Website",
-      url: "https://rusty-conduit.github.io/rusty-conduit-series/",
+      url: "https://rusty-conduit.lazyway.io/",
       note: "Guides and use cases for the whole Rusty Conduit family",
     },
     { label: "Source code", url: REPO, note: "rusty-conduit/rusty-conduit-gui on GitHub" },

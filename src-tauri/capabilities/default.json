@@ -10,7 +10,7 @@
     {
       "identifier": "opener:allow-open-url",
       "allow": [
-        { "url": "https://rusty-conduit.github.io/rusty-conduit-series/*" },
+        { "url": "https://rusty-conduit.lazyway.io/*" },
         { "url": "https://github.com/rusty-conduit/rusty-conduit-gui" },
         { "url": "https://github.com/rusty-conduit/rusty-conduit-gui/*" }
       ]
