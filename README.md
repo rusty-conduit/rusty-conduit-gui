@@ -7,7 +7,7 @@ One system tray app and **Manage Window** for the whole Rusty Conduit proxy fami
 > with care, but nothing here is promised to be production-ready, and the proxies have **no
 > inbound authentication**. Keep them on loopback or a private network you control.
 
-Built with Tauri v2, Svelte 5, and TypeScript over a UI-agnostic Rust workspace that embeds the shared [`rusty-conduit-engine`](https://github.com/jpbaking/rusty-conduit-engine) (pinned to its `v0.8.0` tag). It replaces the earlier **Rusty Conduit (SSH)** app (`rusty-conduit-ssh-gui` `v0.1.0`); see [Upgrading from v0.1.0](docs/RELEASING.md#8-upgrading-from-v010-rusty-conduit-ssh-gui).
+Built with Tauri v2, Svelte 5, and TypeScript over a UI-agnostic Rust workspace that embeds the shared [`rusty-conduit-engine`](https://github.com/rusty-conduit/rusty-conduit-engine) (pinned to its `v0.8.0` tag). It replaces the earlier **Rusty Conduit (SSH)** app (`rusty-conduit-ssh-gui` `v0.1.0`); see [Upgrading from v0.1.0](docs/RELEASING.md#8-upgrading-from-v010-rusty-conduit-ssh-gui).
 
 ## Features
 

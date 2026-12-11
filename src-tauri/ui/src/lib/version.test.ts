@@ -49,7 +49,7 @@ describe("releaseStage", () => {
 });
 
 describe("releaseNotesUrl", () => {
-  const repo = "https://github.com/jpbaking/rusty-conduit-gui";
+  const repo = "https://github.com/rusty-conduit/rusty-conduit-gui";
 
   test("links a release build to its own tag", () => {
     assert.equal(releaseNotesUrl(repo, "0.2.0-beta.6"), `${repo}/releases/tag/v0.2.0-beta.6`);

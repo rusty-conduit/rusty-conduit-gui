@@ -7,15 +7,15 @@
   /** The tag's label (`beta`), shown as a pill; none for a final release. */
   const STAGE = releaseStage(VERSION);
   const ENGINE_VERSION = __ENGINE_VERSION__;
-  const REPO = "https://github.com/jpbaking/rusty-conduit-gui";
+  const REPO = "https://github.com/rusty-conduit/rusty-conduit-gui";
 
   const LINKS: { label: string; url: string; note: string }[] = [
     {
       label: "Website",
-      url: "https://jpbaking.github.io/rusty-conduit-series/",
+      url: "https://rusty-conduit.github.io/rusty-conduit-series/",
       note: "Guides and use cases for the whole Rusty Conduit family",
     },
-    { label: "Source code", url: REPO, note: "jpbaking/rusty-conduit-gui on GitHub" },
+    { label: "Source code", url: REPO, note: "rusty-conduit/rusty-conduit-gui on GitHub" },
     {
       label: "Release notes",
       url: releaseNotesUrl(REPO, VERSION),
