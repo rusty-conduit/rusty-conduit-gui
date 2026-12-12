@@ -1,4 +1,4 @@
-# Rusty Conduit GUI — UI-agnostic Rust workspace.
+# RustyConduit — UI-agnostic Rust workspace.
 #
 # All connection, vault, and session orchestration logic lives in these crates so the
 # Tauri/Svelte frontend stays a thin adapter.
@@ -17,7 +17,7 @@ members = [
 # Shared workspace dependencies so every crate pins identical versions.
 [workspace.dependencies]
 # Library-first proxy engine (U1), pinned to the engine's v0.8.0 tag.
-rusty-conduit-engine = { git = "https://github.com/rusty-conduit/rusty-conduit-engine", tag = "v0.8.0", features = ["import"] }
+rusty-conduit-engine = { git = "https://github.com/RustyConduit/rusty-conduit-engine", tag = "v0.8.0", features = ["import"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"

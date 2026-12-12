@@ -1,8 +1,8 @@
 [package]
 name = "rusty-conduit-gui"
-version = "1.1.1"
+version = "1.1.2"
 edition = "2021"
-description = "Desktop shell for Rusty Conduit GUI: Tauri v2 adapter over the conduit crates."
+description = "Desktop shell for RustyConduit: Tauri v2 adapter over the conduit crates."
 license = "BSD-3-Clause"
 
 [lib]

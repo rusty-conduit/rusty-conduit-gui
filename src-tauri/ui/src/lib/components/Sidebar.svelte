@@ -291,7 +291,7 @@
 <svelte:window onkeydown={onWindowKeydown} />
 
 <aside class="sidebar">
-  <div class="brand">Rusty Conduit GUI</div>
+  <div class="brand">RustyConduit</div>
 
   <div class="sidebar-tools">
     <input type="search" placeholder="Search" aria-label="Search proxies and tunnels" bind:value={store.search} />

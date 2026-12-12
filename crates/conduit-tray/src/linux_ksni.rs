@@ -438,7 +438,7 @@ mod tests {
         assert_eq!(
             labels,
             [
-                "Rusty Conduit GUI — 0 proxies running · 0 tunnels need attention",
+                "RustyConduit — 0 proxies running · 0 tunnels need attention",
                 "",
                 "TUNNELS",
                 "● prod__eu — Connected",
@@ -519,7 +519,7 @@ mod tests {
         assert_eq!(
             labels,
             [
-                "Rusty Conduit GUI — 1 proxy running · 0 tunnels need attention",
+                "RustyConduit — 1 proxy running · 0 tunnels need attention",
                 "",
                 "PROXIES",
                 "● Work — Running",

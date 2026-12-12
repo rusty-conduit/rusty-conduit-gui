@@ -93,7 +93,7 @@ pub fn version_text() -> String {
 pub fn help_text() -> String {
     format!(
         "{version}
-Desktop tray and Manage Window for Rusty Conduit GUI.
+Desktop tray and Manage Window for RustyConduit.
 
 Usage: {name} [OPTIONS]
 

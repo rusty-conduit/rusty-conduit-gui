@@ -191,7 +191,7 @@ pub struct ImportSummary {
 
 fn not_an_export() -> AppError {
     // Parser errors can quote file content, so they are deliberately not passed on.
-    AppError::Invalid("this file is not a valid Rusty Conduit config export".into())
+    AppError::Invalid("this file is not a valid RustyConduit config export".into())
 }
 
 /// Parses an export file or payload whose app document sits at `config` (`None`: the whole

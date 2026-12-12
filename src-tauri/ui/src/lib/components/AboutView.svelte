@@ -7,15 +7,15 @@
   /** The tag's label (`beta`), shown as a pill; none for a final release. */
   const STAGE = releaseStage(VERSION);
   const ENGINE_VERSION = __ENGINE_VERSION__;
-  const REPO = "https://github.com/rusty-conduit/rusty-conduit-gui";
+  const REPO = "https://github.com/RustyConduit/rusty-conduit-gui";
 
   const LINKS: { label: string; url: string; note: string }[] = [
     {
       label: "Website",
-      url: "https://rusty-conduit.lazyway.io/",
-      note: "Guides and use cases for the whole Rusty Conduit family",
+      url: "https://rustyconduit.lazyway.io/",
+      note: "Guides and use cases for the whole RustyConduit family",
     },
-    { label: "Source code", url: REPO, note: "rusty-conduit/rusty-conduit-gui on GitHub" },
+    { label: "Source code", url: REPO, note: "RustyConduit/rusty-conduit-gui on GitHub" },
     {
       label: "Release notes",
       url: releaseNotesUrl(REPO, VERSION),
@@ -40,7 +40,7 @@
 
   async function copyVersion() {
     try {
-      await navigator.clipboard.writeText(`Rusty Conduit GUI v${VERSION} (rusty-conduit-engine ${ENGINE_VERSION})`);
+      await navigator.clipboard.writeText(`RustyConduit v${VERSION} (rusty-conduit-engine ${ENGINE_VERSION})`);
       copied = true;
       setTimeout(() => (copied = false), 1500);
     } catch {
@@ -59,7 +59,7 @@
       </svg>
       <div>
         <h1>
-          Rusty Conduit GUI
+          RustyConduit
           {#if STAGE}<span class="stage-tag" title={STAGE === "dev" ? "A local build, not a release" : undefined}>{STAGE}</span>{/if}
         </h1>
         <p class="about-version">
@@ -75,7 +75,7 @@
     <section class="about-card" aria-labelledby="about-what">
       <h2 id="about-what">What it does</h2>
       <p>
-        One tray app and Manage Window for the Rusty Conduit proxy family. Build local
+        One tray app and Manage Window for the RustyConduit proxy family. Build local
         <strong>Proxies</strong> whose traffic goes direct, through <strong>SSH Tunnels</strong>, through
         other upstream proxies, or wherever <strong>Auto Switch</strong> rules send it. Save, run,
         autostart, and auto-reconnect them all at once, without touching <code>~/.ssh</code>.

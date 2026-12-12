@@ -1,5 +1,5 @@
 //! One-time upgrade migration from `Rusty Conduit (SSH)` (`io.github.rusty-conduit-ssh-gui`)
-//! to `Rusty Conduit GUI` (`io.github.rusty-conduit-gui`).
+//! to `RustyConduit` (`io.github.rusty-conduit-gui`).
 
 use std::fmt;
 use std::fs;
@@ -13,17 +13,17 @@ use crate::commands::AutostartControl;
 pub const OLD_BUNDLE_ID: &str = "io.github.rusty-conduit-ssh-gui";
 pub const NEW_BUNDLE_ID: &str = "io.github.rusty-conduit-gui";
 pub const OLD_APP_NAME: &str = "Rusty Conduit (SSH)";
-pub const NEW_APP_NAME: &str = "Rusty Conduit GUI";
+pub const NEW_APP_NAME: &str = "RustyConduit";
 pub const OLD_BINARY_NAME: &str = "rusty-conduit-ssh-gui";
 pub const OLD_AUTOSTART_NAME: &str = "rusty-conduit-ssh-gui";
 
 /// One-time banner shown after migrating an existing v0.1.0 profile.
 pub const MIGRATED_BANNER: &str =
-    "Rusty Conduit (SSH) is now Rusty Conduit GUI. Your sessions, vault, and settings were migrated.";
+    "Rusty Conduit (SSH) is now RustyConduit. Your sessions, vault, and settings were migrated.";
 
 /// Banner shown when both old and non-empty new data directories exist.
 pub const NON_EMPTY_CONFLICT_BANNER: &str =
-    "Rusty Conduit (SSH) data was found, but the Rusty Conduit GUI data folder is already in use. Existing files were kept without merging.";
+    "Rusty Conduit (SSH) data was found, but the RustyConduit data folder is already in use. Existing files were kept without merging.";
 
 /// Outcome of the data-directory migration step.
 #[derive(Debug, Clone, PartialEq, Eq)]

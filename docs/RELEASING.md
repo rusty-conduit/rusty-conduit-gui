@@ -1,4 +1,4 @@
-# Releasing Rusty Conduit GUI
+# Releasing RustyConduit
 
 This runbook covers how to cut a release, build installers locally, configure signing, and smoke-test the result.
 
@@ -51,7 +51,7 @@ python3 scripts/release-version.py --ref-type tag --ref-name v0.2.0-beta.6
 The workspace `Cargo.toml` pulls the shared engine, `rusty-conduit-engine`, from a pinned tag:
 
 ```toml
-rusty-conduit-engine = { git = "https://github.com/rusty-conduit/rusty-conduit-engine", tag = "v0.8.0", features = ["import"] }
+rusty-conduit-engine = { git = "https://github.com/RustyConduit/rusty-conduit-engine", tag = "v0.8.0", features = ["import"] }
 ```
 
 No sibling checkout is needed, locally or in CI. Cargo fetches that tag on the first build, and `Cargo.lock` records the exact commit.

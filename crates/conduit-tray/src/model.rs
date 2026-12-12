@@ -7,7 +7,7 @@ use conduit_runtime::{ListenerInfo, ProxyState, SessionState};
 use uuid::Uuid;
 
 /// Name shown at the top of the tray menu.
-pub const APP_TITLE: &str = "Rusty Conduit GUI";
+pub const APP_TITLE: &str = "RustyConduit";
 
 /// The routing profile name that sends everything direct.
 pub const PROFILE_DIRECT: &str = "direct";

@@ -7,7 +7,7 @@
   import BrowseButton from "./BrowseButton.svelte";
   import PasswordRules from "./PasswordRules.svelte";
 
-  const BACKUP_FILES = [{ name: "Rusty Conduit backup", extensions: ["json"] }];
+  const BACKUP_FILES = [{ name: "RustyConduit backup", extensions: ["json"] }];
 
   const uid = $props.id();
 

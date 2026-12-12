@@ -654,7 +654,7 @@ fn warn_error_page(error_page: &Option<PathBuf>, warnings: &mut Vec<String>) {
 
 fn header(cli: &str, proxy: &Proxy) -> String {
     format!(
-        "# {cli} config.toml exported by Rusty Conduit from Proxy {:?}.\n\
+        "# {cli} config.toml exported by RustyConduit from Proxy {:?}.\n\
          # Secrets are never written: see the setup notes at the end of this file.\n\n",
         proxy.name
     )

@@ -26,7 +26,7 @@
     ReadRegStr $0 HKLM "${CONDUIT_LEGACY_UNINSTALL_KEY}" "UninstallString"
   StrCmp $0 "" conduit_legacy_done
   IfSilent conduit_legacy_done
-  MessageBox MB_YESNO|MB_ICONQUESTION "The previous app, Rusty Conduit (SSH), is still installed.$\r$\n$\r$\nRusty Conduit GUI replaces it. Your settings and vault are migrated automatically on first launch.$\r$\n$\r$\nUninstall Rusty Conduit (SSH) now?" IDNO conduit_legacy_done
+  MessageBox MB_YESNO|MB_ICONQUESTION "The previous app, Rusty Conduit (SSH), is still installed.$\r$\n$\r$\nRustyConduit replaces it. Your settings and vault are migrated automatically on first launch.$\r$\n$\r$\nUninstall Rusty Conduit (SSH) now?" IDNO conduit_legacy_done
   ExecWait $0
   conduit_legacy_done:
   Pop $0

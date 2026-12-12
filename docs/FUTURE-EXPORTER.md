@@ -4,7 +4,7 @@ Status: **proposed, not started.** Tracked in [TODO.md](TODO.md).
 
 Export one Proxy, with every Tunnel it routes through, as a zip holding a ready-to-run Docker Compose project and a `README.md` that tells the user how to set it up and run it. Secrets are left out by default, and each one becomes a placeholder file that the README lists. Packaging the real secrets is an explicit opt-in.
 
-The output targets the published CLI images (`ghcr.io/rusty-conduit/rusty-conduit-switch`, `ghcr.io/rusty-conduit/rusty-conduit-ssh`) and is for development, testing, and homelabs, like the CLIs themselves.
+The output targets the published CLI images (`ghcr.io/rustyconduit/rusty-conduit-switch`, `ghcr.io/rustyconduit/rusty-conduit-ssh`) and is for development, testing, and homelabs, like the CLIs themselves.
 
 ---
 
@@ -117,4 +117,4 @@ Written for the specific export, not generic:
 - Existing CLI export: `crates/conduit-core/src/toml_io.rs` (`export_rusty_conduit_switch_toml`, `export_rusty_conduit_ssh_toml`, `TomlExport` notes).
 - What a Proxy references: `crates/conduit-core/src/v2_mapping.rs` (`proxy_referenced_tunnels`, `proxy_referenced_forwards`, `proxy_vault_secret_refs`).
 - OpenSSH renderers: `crates/conduit-openssh/src/config.rs`, `crates/conduit-openssh/src/known_hosts.rs`, `crates/conduit-openssh/src/askpass.rs`.
-- Compose patterns to follow: [rusty-conduit-series Docker: advanced](https://github.com/rusty-conduit/rusty-conduit-series/blob/main/docs/DOCKER-ADVANCED.md) and its [`examples/`](https://github.com/rusty-conduit/rusty-conduit-series/tree/main/examples), especially `ssh-tunnel` (keys in a volume owned by UID `10001`) and `homelab-stack` (a switch routing to tunnel services).
+- Compose patterns to follow: [rusty-conduit-series Docker: advanced](https://github.com/RustyConduit/rusty-conduit-series/blob/main/docs/DOCKER-ADVANCED.md) and its [`examples/`](https://github.com/RustyConduit/rusty-conduit-series/tree/main/examples), especially `ssh-tunnel` (keys in a volume owned by UID `10001`) and `homelab-stack` (a switch routing to tunnel services).
