@@ -4,6 +4,8 @@ version = "1.1.2"
 edition = "2021"
 description = "Desktop shell for RustyConduit: Tauri v2 adapter over the conduit crates."
 license = "BSD-3-Clause"
+homepage = "https://rustyconduit.lazyway.io/"
+repository = "https://github.com/RustyConduit/rusty-conduit-gui"
 
 [lib]
 name = "rusty_conduit_gui_lib"

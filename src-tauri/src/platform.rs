@@ -103,11 +103,16 @@ Options:
   {FLAG_SAFE_RENDERING:<18}  Turn off WebKitGTK compositing to work around rendering glitches
   {help:<18}  Print this help and exit
   {ver:<18}  Print the version and exit
+
+Website: {website}
+Source:  {source}
 ",
         version = version_text(),
         name = env!("CARGO_PKG_NAME"),
         help = format!("{FLAG_HELP_SHORT}, {FLAG_HELP}"),
         ver = format!("{FLAG_VERSION_SHORT}, {FLAG_VERSION}"),
+        website = env!("CARGO_PKG_HOMEPAGE"),
+        source = env!("CARGO_PKG_REPOSITORY"),
     )
 }
 
@@ -233,6 +238,8 @@ mod tests {
         let text = help_text();
         assert!(text.starts_with(&version_text()));
         assert!(text.contains("Usage: rusty-conduit-gui [OPTIONS]"));
+        assert!(text.contains("Website: https://rustyconduit.lazyway.io/"));
+        assert!(text.contains("Source:  https://github.com/RustyConduit/rusty-conduit-gui"));
         for flag in [
             FLAG_TRAY,
             FLAG_SHOW,

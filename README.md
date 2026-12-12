@@ -2,6 +2,8 @@
 
 One system tray app and **Manage Window** for the whole RustyConduit proxy family. Build local **Proxies** whose traffic goes direct, through **SSH Tunnels**, through other upstream proxies, or wherever **Auto Switch** rules send it. Save, run, autostart, and auto-reconnect them all at once, without touching `~/.ssh`.
 
+Website: [rustyconduit.lazyway.io](https://rustyconduit.lazyway.io/), with guides and use cases for the whole family.
+
 > [!IMPORTANT]
 > **For development, testing, labs, and homelabs.** These tools are well tested and built
 > with care, but nothing here is promised to be production-ready, and the proxies have **no
